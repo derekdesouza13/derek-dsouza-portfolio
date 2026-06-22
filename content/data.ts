@@ -4,7 +4,7 @@ export const SITE = {
   subRole: "Cloud & DevOps Enthusiast",
   email: "derekdesouza1310@gmail.com",
   github: "https://github.com/derekdesouza13",
-  linkedin: "https://linkedin.com/in/derekdesouza13",
+  linkedin: "https://linkedin.com/in/derekdesouza1310",
   location: "Available for internships",
   url: "https://derekdsouza.dev",
   description:

@@ -74,7 +74,7 @@ export function Contact() {
             <Linkedin size={18} className="text-accent" />
             <div>
               <p className="text-sm font-medium text-ink">LinkedIn</p>
-              <p className="font-mono text-[12.5px] text-ink-muted">in/derekdesouza13</p>
+              <p className="font-mono text-[12.5px] text-ink-muted">derekdesouza1310/</p>
             </div>
           </a>
         </div>
