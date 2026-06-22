@@ -1,75 +1,116 @@
-# Derek Dsouza — Portfolio
+# Derek Dsouza Portfolio
 
-A production-grade software engineering portfolio built with Next.js 15, TypeScript, Tailwind CSS, and Framer Motion.
+A modern, high-performance software engineering portfolio built with Next.js, TypeScript, and Tailwind CSS.
 
-## Design system
+## Overview
 
-- **Background:** `#0B0E14` near-black navy, with raised surfaces at `#11151D` / `#161B25`
-- **Accent:** `#5B8DEF` indigo, used sparingly for links, the live-status dot, and emphasis
-- **Status colors:** `#3DDC97` live/green, `#F5A623` warn, `#F2545B` error — used in the hero's terminal window
-- **Type:** Inter (display/body) + JetBrains Mono (labels, eyebrows, code-style copy)
-- **Signature element:** the hero's animated `deploy.log` terminal panel, and section eyebrows written as code comments (`// 02 — projects`) — both reinforce the engineering-first positioning instead of generic numbered badges
+This portfolio showcases my experience in:
 
-## Getting started
+* Full-Stack Development
+* Cloud Infrastructure
+* DevOps & CI/CD
+* AI-Powered Applications
+* Software Architecture
+
+The website highlights production-focused projects, internship experience, technical skills, and engineering practices used across real-world software systems.
+
+## Featured Projects
+
+### SolarBrix
+
+AI-powered solar design platform that automates solar planning and layout generation through intelligent optimization and full-stack architecture.
+
+### Sentinel AI
+
+Real-time incident detection and monitoring platform built using FastAPI, WebSockets, asynchronous processing, and cloud-native deployment practices.
+
+### Dr. Arvind Website
+
+Production healthcare website designed and developed for a practicing oral and maxillofacial surgeon with a strong focus on performance, accessibility, and SEO.
+
+## Tech Stack
+
+### Frontend
+
+* Next.js 15
+* React
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+
+### Backend
+
+* Node.js
+* FastAPI
+* REST APIs
+
+### Databases
+
+* PostgreSQL
+* MongoDB
+* Redis
+
+### Cloud & DevOps
+
+* AWS
+* Docker
+* GitHub Actions
+* CI/CD Pipelines
+* Vercel
+
+## Features
+
+* Responsive Design
+* SEO Optimized
+* Structured Data
+* Open Graph Support
+* Dynamic Sitemap
+* Accessibility Focused
+* Modern Animations
+* Production-Ready Architecture
+
+## Getting Started
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Run development server:
+
+```bash
 npm run dev
 ```
 
-Visit `http://localhost:3000`.
+Build for production:
 
 ```bash
-npm run build   # production build
-npm run start   # serve the production build locally
-npm run lint    # eslint
+npm run build
 ```
 
-## Project structure
+Start production server:
 
-```
-app/
-  layout.tsx        # root layout, fonts, metadata, JSON-LD
-  page.tsx           # assembles all sections
-  globals.css         # design tokens / base styles
-  sitemap.ts          # dynamic sitemap.xml
-  robots.ts           # dynamic robots.txt
-  not-found.tsx        # custom 404
-  api/contact/route.ts # contact form handler (serverless)
-components/
-  layout/             # navbar, footer
-  sections/           # hero, about, projects, experience, skills, infra, github, contact
-  ui/                  # button, card, badge, input — shadcn-style primitives
-content/
-  data.ts              # single source of truth for all copy/data
-lib/
-  utils.ts             # cn() class-merge helper
+```bash
+npm run start
 ```
 
-All copy, project details, experience, and skills live in `content/data.ts`. Edit that one file to update the entire site.
+## Live Website
 
-## Wiring the contact form
+Portfolio:
+https://your-domain.dev
 
-`app/api/contact/route.ts` currently logs submissions. Connect a real provider by editing that file:
+## Connect With Me
 
-- **Resend:** `npm i resend`, then call `resend.emails.send(...)` inside the handler
-- **SendGrid:** swap in `@sendgrid/mail`
-- **Database:** insert into Postgres/Supabase instead of (or in addition to) sending email
+GitHub:
+https://github.com/derekdesouza13
 
-## Deploying to Vercel
+LinkedIn:
+https://linkedin.com/in/derekdesouza13
 
-1. Push this repo to GitHub.
-2. Import the repo at [vercel.com/new](https://vercel.com/new).
-3. Framework preset: **Next.js** (auto-detected). No environment variables required unless you wire up the contact form to a provider that needs an API key.
-4. Update `SITE.url` in `content/data.ts` to your real domain once deployed, and regenerate `og-image.png` for social previews.
+Email:
+[derekdesouza1310@gmail.com](mailto:derekdesouza1310@gmail.com)
 
-## Performance & SEO checklist
+---
 
-- [x] Static-first rendering — no client data fetching on the critical path
-- [x] `next/font` for self-hosted, zero-layout-shift fonts
-- [x] Metadata, Open Graph, Twitter cards, and JSON-LD `Person` schema in `app/layout.tsx`
-- [x] Dynamic `sitemap.xml` and `robots.txt`
-- [x] Semantic landmarks (`header`, `main`, `section`, `footer`) and skip-friendly heading order
-- [x] Visible focus states and `prefers-reduced-motion` support in `globals.css`
-- [ ] Add a real `public/og-image.png` (1200×630) before launch
-- [ ] Run `npm run build && npx next start` and audit with Lighthouse before submitting applications
+Built using Next.js, TypeScript, and modern web engineering practices.
